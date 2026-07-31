@@ -1,0 +1,47 @@
+@font-face {
+  font-family: 'UndertaleDeltarune';
+  src: url('../fonts/PixelOperator-Bold.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+  font-family: 'UndertaleDeltarune';
+  color: white;
+}
+
+input, button, textarea, select {
+  font-family: inherit;
+}
+
+/* =========== Estilo para Enlaces ===========*/
+a {
+  color: green;/*verde oscuro*/
+
+  font-weight: bold;       /* también: normal, bolder, lighter, o un número: 100–900 */
+  font-style: normal;     /* también: normal, oblique */
+  text-transform: capitalize; /* también: lowercase, capitalize, none */
+  /*letter-spacing: ;      espacio entre letras */
+
+  text-decoration: none; /*   también: underline, overline, line-through */
+}
+
+a:hover {
+  color: #00ff00; /* verde estilo terminal/matrix */
+  text-decoration: underline;
+}
+
+/* =========== Estilo para Bloques de Texto y Texto ===========*/
+
+.block_text {
+  background-color: rgba(0, 0, 0);
+  border: 3px solid white;
+
+  padding: 1%;
+
+  font-size: auto;
+}
+
+strong {
+  color: #00ffff; /* celeste estilo terminal/matrix */
+}
