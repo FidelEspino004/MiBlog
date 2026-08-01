@@ -1,0 +1,25 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    
+    grid-template-areas:
+        ". main .";
+    
+
+    gap: 20px; /* define el espacio entre los elementos del grid */
+    width: 70%; /* define el ancho del contenedor al 70% del ancho de la ventana (osea que hay un 30% que no se usa)*/
+    padding: 5%; /* define el espacio interno del contenedor */
+    margin: 0 auto;
+}
+
+main {
+    grid-area: main;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 20px; /* define el espacio entre los elementos del main */
+
+    margin: 0 auto;
+}
