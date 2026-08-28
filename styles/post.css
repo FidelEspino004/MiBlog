@@ -4,7 +4,7 @@
 
     grid-template-areas:
         ". header ."
-        ". main .";
+        "main main main";
 
 
     gap: 20px; /* define el espacio entre los elementos del grid */
@@ -24,11 +24,44 @@ header {
 main {
     grid-area: main;
 
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-
-    gap: 20px; /* define el espacio entre los elementos del main */
-
+    display: grid;
+    grid-template-columns: 1fr;  /* ← agregar esto */
+    gap: 20px;
     margin: 0 auto;
+
+    width: 100%;
+}
+
+.collapsible {
+  background-color: rgba(0, 0, 0);
+  border: 3px solid white;
+  padding: 1%;
+  box-sizing: border-box;
+
+  width: 100%;
+}
+
+.collapsible-summary {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+
+  cursor: pointer;
+  font-weight: bold;
+
+  text-shadow: #00ff00 0px 0px 10px;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+
+  white-space: nowrap;
+}
+
+.collapsible-summary::before {
+  content: '+'; 
+  display: inline-block;
+  margin-right: 8px;
+  transition: transform 0.2s ease;
+}
+
+details[open] .collapsible-summary::before {
+  content: '−';
 }
