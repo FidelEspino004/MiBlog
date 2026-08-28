@@ -47,6 +47,9 @@ aside {
     list-style-type: none; /* Elimina los puntos de la lista */
 }
 
+#actualizaciones {
+    overflow-y: auto;
+}
 #actualizaciones ul {
     color: aqua;
 
